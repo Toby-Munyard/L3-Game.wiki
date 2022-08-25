@@ -12,33 +12,33 @@ Left and right arrow keys will move the player left and right. Up and down arrow
 **Difficulty** <br>
 The game will have 3 difficulties, easy, medium and hard. The harder the difficulty the more enemies will fall in each level.<br>
 **Variables** <br>
-` //game variables
-        var gameRun = true;
-        var gameWin = false;
-        var stageNumber = 1;
-        var health = 3;
-        var score = 0;
-        var touchingPlatform = false;
-        var Background1 = new Image();
-        Background1.src = 'images/Background.png';
-        var Background2 = new Image();
-        Background2.src = 'images/Background2.png';
-        var Background3 = new Image();
-        Background3.src = 'images/Background3.jpg';
-        var Background4 = new Image();
-        Background4.src = 'images/Background4.png';
-        var Background5 = new Image();
-        Background5.src = 'images/Background5.jpg';
-        var Stage1Bottom = new Image();
-        Stage1Bottom.src = 'images/Stage1Bottom.png';
-        var Stage2Bottom = new Image();
-        Stage2Bottom.src = 'images/Stage2Bottom.png';
-        var Stage3Bottom = new Image();
-        Stage3Bottom.src = 'images/Stage3Bottom.png';
-        var Stage4Bottom = new Image();
-        Stage4Bottom.src = 'images/Stage4Bottom.png';
-        var Stage5Bottom = new Image();
-        Stage5Bottom.src = 'images/Stage5Bottom.png';
+ //game variables<br>
+        var gameRun = true;<br>
+        var gameWin = false;<br>
+        var stageNumber = 1;<br>
+        var health = 3;<br>
+        var score = 0;<br>
+        var touchingPlatform = false;<br>
+        var Background1 = new Image();<br>
+        Background1.src = 'images/Background.png';<br>
+        var Background2 = new Image();<br>
+        Background2.src = 'images/Background2.png';<br>
+        var Background3 = new Image();<br>
+        Background3.src = 'images/Background3.jpg';<br>
+        var Background4 = new Image();<br>
+        Background4.src = 'images/Background4.png';<br>
+        var Background5 = new Image();<br>
+        Background5.src = 'images/Background5.jpg';<br>
+        var Stage1Bottom = new Image();<br>
+        Stage1Bottom.src = 'images/Stage1Bottom.png';<br>
+        var Stage2Bottom = new Image();<br>
+        Stage2Bottom.src = 'images/Stage2Bottom.png';<br>
+        var Stage3Bottom = new Image();<br>
+        Stage3Bottom.src = 'images/Stage3Bottom.png';<br>
+        var Stage4Bottom = new Image();<br>
+        Stage4Bottom.src = 'images/Stage4Bottom.png';<br>
+        var Stage5Bottom = new Image();<br>
+        Stage5Bottom.src = 'images/Stage5Bottom.png';<br>
 
         //bottom of game
         var bXpos = 0;
@@ -94,4 +94,4 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
         const COIN_SPRITES = 6;
         var coinSpriteNum = 0;
         var coinSpriteSheetCols = 0;
-        var aniFrameRate = 0.1; `
+        var aniFrameRate = 0.1; 
