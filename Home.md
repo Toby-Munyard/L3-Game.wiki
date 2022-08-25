@@ -40,58 +40,58 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
         var Stage5Bottom = new Image();<br>
         Stage5Bottom.src = 'images/Stage5Bottom.png';<br>
 
-        //bottom of game
-        var bXpos = 0;
-        var bYpos = 520;
+        //bottom of game<br>
+        var bXpos = 0;<br>
+        var bYpos = 520;<br>
 
-        //background variables
-        var BackgroundWidth = 1000;
-        var BackgroundHeight = 600;
+        //background variables<br>
+        var BackgroundWidth = 1000;<br>
+        var BackgroundHeight = 600;<br>
 
-        //player vars
-        var pXpos = 0;
-        var pYpos = 0;
-        var pXSpeed = 5;
-        var pYSpeed = 5;
-        const P_SIZE = 40;
-        PLAYERIMG = [];
-        PLAYERIMG.src = [];
+        //player vars<br>
+        var pXpos = 0;<br>
+        var pYpos = 0;<br>
+        var pXSpeed = 5;<br>
+        var pYSpeed = 5;<br>
+        const P_SIZE = 40;<br>
+        PLAYERIMG = [];<br>
+        PLAYERIMG.src = [];<br>
 
-        //enemy vars
-        var enemies = [];
-        var setUp = true;
-        var totalEnemies = 5;
-        var enemyCounter = 0;
+        //enemy vars<br>
+        var enemies = [];<br>
+        var setUp = true;<br>
+        var totalEnemies = 5;<br>
+        var enemyCounter = 0;<br>
 
-        //movement vars
-        var leftKeyPressed = false;
-        var upKeyPressed = false;
-        var rightKeyPressed = false;
-        var downKeyPressed = false;
-        var spaceKeyPressed = false;
+        //movement vars<br>
+        var leftKeyPressed = false;<br>
+        var upKeyPressed = false;<br>
+        var rightKeyPressed = false;<br>
+        var downKeyPressed = false;<br>
+        var spaceKeyPressed = false;<br>
 
-        //movement constants
-        const LEFT_KEY = 37;
-        const UP_KEY = 38;
-        const RIGHT_KEY = 39;
-        const DOWN_KEY = 40;
-        const SPACE_KEY = 32;
+        //movement constants<br>
+        const LEFT_KEY = 37;<br>
+        const UP_KEY = 38;<br>
+        const RIGHT_KEY = 39;<br>
+        const DOWN_KEY = 40;<br>
+        const SPACE_KEY = 32;<br>
 
-        //platfrom vars
-        var platforms = [];
-        var totalPlatforms = 5;
-        var platformCounter = 0;
-        var coinXsource = 0;
-        var coinYsource = 0;
-        const COIN_WIDTH = 200;
-        const COIN_HEIGHT = 300;
-        var coinXpos = 0;
-        var coinYpos = 0;
-        const COIN_ACTUAL_WIDTH = 60;
-        const COIN_ACTUAL_HEIGHT = 80;
+        //platfrom vars<br>
+        var platforms = [];<br>
+        var totalPlatforms = 5;<br>
+        var platformCounter = 0;<br>
+        var coinXsource = 0;<br>
+        var coinYsource = 0;<br>
+        const COIN_WIDTH = 200;<br>
+        const COIN_HEIGHT = 300;<br>
+        var coinXpos = 0;<br>
+        var coinYpos = 0;<br>
+        const COIN_ACTUAL_WIDTH = 60;<br>
+        const COIN_ACTUAL_HEIGHT = 80;<br>
 
-        var coinSpriteArray = [];
-        const COIN_SPRITES = 6;
-        var coinSpriteNum = 0;
-        var coinSpriteSheetCols = 0;
-        var aniFrameRate = 0.1; 
+        var coinSpriteArray = [];<br>
+        const COIN_SPRITES = 6;<br>
+        var coinSpriteNum = 0;<br>
+        var coinSpriteSheetCols = 0;<br>
+        var aniFrameRate = 0.1; <br>
