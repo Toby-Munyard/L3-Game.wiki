@@ -41,11 +41,9 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
         Stage5Bottom.src = 'images/Stage5Bottom.png';<br>//bottom of game<br>
         var bXpos = 0;<br>
         var bYpos = 520;<br>
-
         //background variables<br>
         var BackgroundWidth = 1000;<br>
         var BackgroundHeight = 600;<br>
-
         //player vars<br>
         var pXpos = 0;<br>
         var pYpos = 0;<br>
@@ -54,27 +52,23 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
         const P_SIZE = 40;<br>
         PLAYERIMG = [];<br>
         PLAYERIMG.src = [];<br>
-
         //enemy vars<br>
         var enemies = [];<br>
         var setUp = true;<br>
         var totalEnemies = 5;<br>
         var enemyCounter = 0;<br>
-
         //movement vars<br>
         var leftKeyPressed = false;<br>
         var upKeyPressed = false;<br>
         var rightKeyPressed = false;<br>
         var downKeyPressed = false;<br>
         var spaceKeyPressed = false;<br>
-
         //movement constants<br>
         const LEFT_KEY = 37;<br>
         const UP_KEY = 38;<br>
         const RIGHT_KEY = 39;<br>
         const DOWN_KEY = 40;<br>
         const SPACE_KEY = 32;<br>
-
         //platfrom vars<br>
         var platforms = [];<br>
         var totalPlatforms = 5;<br>
@@ -87,7 +81,6 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
         var coinYpos = 0;<br>
         const COIN_ACTUAL_WIDTH = 60;<br>
         const COIN_ACTUAL_HEIGHT = 80;<br>
-
         var coinSpriteArray = [];<br>
         const COIN_SPRITES = 6;<br>
         var coinSpriteNum = 0;<br>
