@@ -12,7 +12,7 @@ Left and right arrow keys will move the player left and right. Up and down arrow
 **Difficulty** <br>
 The game will have 3 difficulties, easy, medium and hard. The harder the difficulty the more enemies will fall in each level.<br>
 **Variables** <br>
-`//game variables
+` //game variables
         var gameRun = true;
         var gameWin = false;
         var stageNumber = 1;
@@ -94,4 +94,4 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
         const COIN_SPRITES = 6;
         var coinSpriteNum = 0;
         var coinSpriteSheetCols = 0;
-        var aniFrameRate = 0.1;`
+        var aniFrameRate = 0.1; `
