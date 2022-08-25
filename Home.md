@@ -38,7 +38,7 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
         var Stage4Bottom = new Image();<br>
         Stage4Bottom.src = 'images/Stage4Bottom.png';<br>
         var Stage5Bottom = new Image();<br>
-        Stage5Bottom.src = 'images/Stage5Bottom.png';<br>//bottom of game<br>
+        Stage5Bottom.src = 'images/Stage5Bottom.png';<br>//bottom of game<br><br>
         var bXpos = 0;<br>
         var bYpos = 520;<br>
         //background variables<br>
