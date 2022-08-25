@@ -38,12 +38,12 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
         var Stage4Bottom = new Image();<br>
         Stage4Bottom.src = 'images/Stage4Bottom.png';<br>
         var Stage5Bottom = new Image();<br>
-        Stage5Bottom.src = 'images/Stage5Bottom.png';<br>//bottom of game<br><br>
+        Stage5Bottom.src = 'images/Stage5Bottom.png';<br><br>//bottom of game<br>
         var bXpos = 0;<br>
-        var bYpos = 520;<br>
+        var bYpos = 520;<br><br>
         //background variables<br>
         var BackgroundWidth = 1000;<br>
-        var BackgroundHeight = 600;<br>
+        var BackgroundHeight = 600;<br><br>
         //player vars<br>
         var pXpos = 0;<br>
         var pYpos = 0;<br>
@@ -51,24 +51,24 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
         var pYSpeed = 5;<br>
         const P_SIZE = 40;<br>
         PLAYERIMG = [];<br>
-        PLAYERIMG.src = [];<br>
+        PLAYERIMG.src = [];<br><br>
         //enemy vars<br>
         var enemies = [];<br>
         var setUp = true;<br>
         var totalEnemies = 5;<br>
-        var enemyCounter = 0;<br>
+        var enemyCounter = 0;<br><br>
         //movement vars<br>
         var leftKeyPressed = false;<br>
         var upKeyPressed = false;<br>
         var rightKeyPressed = false;<br>
         var downKeyPressed = false;<br>
-        var spaceKeyPressed = false;<br>
+        var spaceKeyPressed = false;<br><br>
         //movement constants<br>
         const LEFT_KEY = 37;<br>
         const UP_KEY = 38;<br>
         const RIGHT_KEY = 39;<br>
         const DOWN_KEY = 40;<br>
-        const SPACE_KEY = 32;<br>
+        const SPACE_KEY = 32;<br><br>
         //platfrom vars<br>
         var platforms = [];<br>
         var totalPlatforms = 5;<br>
