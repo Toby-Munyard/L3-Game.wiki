@@ -86,3 +86,19 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
         var coinSpriteNum = 0;<br>
         var coinSpriteSheetCols = 0;<br>
         var aniFrameRate = 0.1; <br>
+**Functions**<br>
+ player.move();<br>
+              player.collide();<br>
+                playerStop();<br>
+                GameEnd();<br>
+                bottomCollision();<br>
+                playerStop();<br>
+                NewLevel();<br>
+                changeStyle();<br>
+                player.draw();<br>
+                makeEnemy();<br>
+                makecoin();<br>
+                coinAnimation();<br>
+                drawCoins();<br>
+                CoinHit();<br>
+                topCollision();<br>
