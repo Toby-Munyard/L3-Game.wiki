@@ -85,20 +85,28 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
         const COIN_SPRITES = 6;<br>
         var coinSpriteNum = 0;<br>
         var coinSpriteSheetCols = 0;<br>
-        var aniFrameRate = 0.1; <br>
+        var aniFrameRate = 0.1; <br><br>
 **Functions**<br>
  player.move();<br>
+Allows the player to move using the arrow keys, run through the "player" javascript file, hence the player. in the function name.<br>
               player.collide();<br>
-                playerStop();<br>
+Stops the player from leaving the canvas, run through the "player" javascript file, hence the player. in the function name.<br>
                 GameEnd();<br>
+Detects if the 'health' variable is at or below 0 and if it is then the game ends and puts up the "lose" screen.<br>
                 bottomCollision();<br>
-                playerStop();<br>
+Detects if the player is touching the point of the canvas where the floor art is, and stops player from moving any further down if they are.<br>
                 NewLevel();<br>
+If the player's xPos exceeds the canvas width the stageNumber is increased which then loads new background and floor art, changing the art style for each stage works with changeStyle().<br> 
                 changeStyle();<br>
+Works with NewLevel(), changes the art on the background and floor of the canvas to give each stage a new and unique feel for the player.<br>
                 player.draw();<br>
+Draws the player on the canvas, allowing them to be seen and controlled, run through the "player" javascript file, hence the player. in the function name.<br>
                 makeEnemy();<br>
+Array that runs and spawns the enemies that the player must dodge during the game, decides random speed for enemies and has spacing to ensure all enemies don't spawn in the same place.<br>
                 makecoin();<br>
+Array that runs and spawns coins that the player must collect during the game to increase their score, has randomness in the x and y pos to allow for each run through of the game to feel slightly different and mean the player won't move the same way every time. Also has gaps/spacing to make sure the coins don't spawn on top of each other.<br>
                 coinAnimation();<br>
+
                 drawCoins();<br>
                 CoinHit();<br>
                 topCollision();<br>
