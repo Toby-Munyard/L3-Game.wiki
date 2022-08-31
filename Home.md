@@ -88,9 +88,9 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
         var aniFrameRate = 0.1; <br><br>
 **Functions**<br>
  player.move();<br>
-Allows the player to move using the arrow keys, run through the "player" javascript file, hence the player. in the function name.<br>
+Allows the player to move using the arrow keys, run through the "player" JavaScript file, hence the player. in the function name.<br>
               player.collide();<br>
-Stops the player from leaving the canvas, run through the "player" javascript file, hence the player. in the function name.<br>
+Stops the player from leaving the canvas, run through the "player" JavaScript file, hence the player. in the function name.<br>
                 GameEnd();<br>
 Detects if the 'health' variable is at or below 0 and if it is then the game ends and puts up the "lose" screen.<br>
                 bottomCollision();<br>
@@ -100,7 +100,7 @@ If the player's xPos exceeds the canvas width the stageNumber is increased which
                 changeStyle();<br>
 Works with NewLevel(), changes the art on the background and floor of the canvas to give each stage a new and unique feel for the player.<br>
                 player.draw();<br>
-Draws the player on the canvas, allowing them to be seen and controlled, run through the "player" javascript file, hence the player. in the function name.<br>
+Draws the player on the canvas, allowing them to be seen and controlled, run through the "player" JavaScript file, hence the player. in the function name.<br>
                 makeEnemy();<br>
 Array that runs and spawns the enemies that the player must dodge during the game, decides random speed for enemies and has spacing to ensure all enemies don't spawn in the same place.<br>
                 makecoin();<br>
@@ -120,4 +120,11 @@ Allows the drawing of images on the canvas, meaning things like sprite animation
 function drawSprite(img, sX, sY, sW, sH, dX, dY, dW, dH) {<br>
 canvasContext.drawImage(img, sX, sY, sW, sH, dX, dY, dW, dH);<br>
 };<br>
-Uses the drawImg function to allow for sprite animation by moving the x and y pos of what is being drawn to use a sprite sheet. 
+Uses the drawImg function to allow for sprite animation by moving the x and y pos of what is being drawn to use a sprite sheet. <br><br>
+**Classes**<br>
+player.js<br>
+Separate JavaScript class used in creating the player, who is controlled when playing the game.<br>
+enemy.js<br>
+Separate JavaScript class used in creating the enemies, the enemies attempt to hit the player and player must dodge them to make sure their 'health' does not drop below 1, causing the game to end.<br>
+coin.js<br>
+Separate JavaScript class used in creating the coins, picked up by the player throughout the game in order to increase their "score" variable.
