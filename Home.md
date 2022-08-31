@@ -113,11 +113,11 @@ Uses the drawSprite function to draw coins on the canvas using coin vars and som
 Detects both the coins and players positions on the canvas and if there is overlap coin will be moved above the canvas where the player cannot touch it again and increases the 'score' variable by one for each coin picked up.<br>
                 topCollision();<br>
 Stops the player from escaping out the top of the canvas by detecting the players yPos compared to the canvas height.<br>
-drawImg(src, x, y, w, h) {
-canvasContext.drawImage(src, x, y, w, h);
+drawImg(src, x, y, w, h) {<br>
+canvasContext.drawImage(src, x, y, w, h);<br>
 };<br>
 Allows the drawing of images on the canvas, meaning things like sprite animation can be done smoothly.<br>
-function drawSprite(img, sX, sY, sW, sH, dX, dY, dW, dH) {
-            canvasContext.drawImage(img, sX, sY, sW, sH, dX, dY, dW, dH);
+function drawSprite(img, sX, sY, sW, sH, dX, dY, dW, dH) {<br>
+canvasContext.drawImage(img, sX, sY, sW, sH, dX, dY, dW, dH);<br>
 };<br>
 Uses the drawImg function to allow for sprite animation by moving the x and y pos of what is being drawn to use a sprite sheet. 
