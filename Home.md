@@ -106,7 +106,10 @@ Array that runs and spawns the enemies that the player must dodge during the gam
                 makecoin();<br>
 Array that runs and spawns coins that the player must collect during the game to increase their score, has randomness in the x and y pos to allow for each run through of the game to feel slightly different and mean the player won't move the same way every time. Also has gaps/spacing to make sure the coins don't spawn on top of each other.<br>
                 coinAnimation();<br>
-
+Runs the vars and loops that allow the coinSpriteSheet to be animated and played on top of coin x and y pos to give the impression to the player that the coins are spinning, adding visual appeal.<br>
                 drawCoins();<br>
+Uses the drawSprite function to draw coins on the canvas using coin vars and some private coins. variables.
                 CoinHit();<br>
+Detects both the coins and players positions on the canvas and if there is overlap coin will be moved above the canvas where the player cannot touch it again and increases the 'score' variable by one for each coin picked up.<br>
                 topCollision();<br>
+Stops the player from escaping out the top of the canvas by detecting the players yPos compared to the canvas height.
