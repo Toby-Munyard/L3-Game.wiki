@@ -11,3 +11,5 @@ You get hit by too many enemies and your 'health' variable drops below one. Havi
 Left and right arrow keys will move the player left and right. Up and down arrow keys will more the player up and down. Gravity will also be pulling the player down whenever they move above the bottom of the canvas.<br>
 **Difficulty** <br>
 The game will have 3 difficulties, easy, medium and hard. The harder the difficulty the more enemies will fall in each level. The enemies speed will also increase with the difficulty, making them harder to dodge.<br>
+**Feedback**<br>
+It was suggested that a intro screen to my game may make it more visually appealing. As a response to this feedback I created the intro.html and styles.css files to allow me to make the game more visually appealing and listen to this feedback. Now when you boot up the game you are greated by a intro screen and must click a button before the real game on game.html is played for the player.
