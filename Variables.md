@@ -56,20 +56,24 @@
         const RIGHT_KEY = 39;<br>
         const DOWN_KEY = 40;<br>
         const SPACE_KEY = 32;<br><br>
-        //platfrom vars<br>
-        var platforms = [];<br>
-        var totalPlatforms = 5;<br>
-        var platformCounter = 0;<br>
+        //coin vars<br>
+        var coins = [];<br>
+        var totalcoins = 5;<br>
+        var coinCounter = 0;<br>
         var coinXsource = 0;<br>
         var coinYsource = 0;<br>
+        var coinXpos = 0;<br>
+        var coinYpos = 0;<br><br>
+
+        //coin constants<br>
         const COIN_WIDTH = 200;<br>
         const COIN_HEIGHT = 300;<br>
-        var coinXpos = 0;<br>
-        var coinYpos = 0;<br>
         const COIN_ACTUAL_WIDTH = 60;<br>
-        const COIN_ACTUAL_HEIGHT = 80;<br>
+        const COIN_ACTUAL_HEIGHT = 80;<br><br>
+
+        //coin animation vars & constants<br>
         var coinSpriteArray = [];<br>
         const COIN_SPRITES = 6;<br>
         var coinSpriteNum = 0;<br>
         var coinSpriteSheetCols = 0;<br>
-        var aniFrameRate = 0.1; <br><br>
+        var aniFrameRate = 0.1;<br>
