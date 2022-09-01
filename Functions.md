@@ -22,13 +22,13 @@ Runs the vars and loops that allow the coinSpriteSheet to be animated and played
                 drawCoins();<br>
 Uses the drawSprite function to draw coins on the canvas using coin vars and some private coins. variables.<br><br>
                 CoinHit();<br>
-Detects both the coins and players positions on the canvas and if there is overlap coin will be moved above the canvas where the player cannot touch it again and increases the 'score' variable by one for each coin picked up.<br>
+Detects both the coins and players positions on the canvas and if there is overlap coin will be moved above the canvas where the player cannot touch it again and increases the 'score' variable by one for each coin picked up.<br><br>
                 topCollision();<br>
-Stops the player from escaping out the top of the canvas by detecting the players yPos compared to the canvas height.<br>
+Stops the player from escaping out the top of the canvas by detecting the players yPos compared to the canvas height.<br><br>
 drawImg(src, x, y, w, h) {<br>
 canvasContext.drawImage(src, x, y, w, h);<br>
 };<br>
-Allows the drawing of images on the canvas, meaning things like sprite animation can be done smoothly.<br>
+Allows the drawing of images on the canvas, meaning things like sprite animation can be done smoothly.<br><br>
 function drawSprite(img, sX, sY, sW, sH, dX, dY, dW, dH) {<br>
 canvasContext.drawImage(img, sX, sY, sW, sH, dX, dY, dW, dH);<br>
 };<br>
