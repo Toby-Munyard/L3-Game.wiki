@@ -1,10 +1,10 @@
 **Functions**<br>
  player.move();<br>
-Allows the player to move using the arrow keys, run through the "player" JavaScript file, hence the player. in the function name.<br>
+Allows the player to move using the arrow keys, run through the "player" JavaScript file, hence the player. in the function name.<br><br>
               player.collide();<br>
-Stops the player from leaving the canvas, run through the "player" JavaScript file, hence the player. in the function name.<br>
+Stops the player from leaving the canvas, run through the "player" JavaScript file, hence the player. in the function name.<br><br>
                 GameEnd();<br>
-Detects if the 'health' variable is at or below 0 and if it is then the game ends and puts up the "lose" screen.<br>
+Detects if the 'health' variable is at or below 0 and if it is then the game ends and puts up the "lose" screen.<br><br>
                 bottomCollision();<br>
 Detects if the player is touching the point of the canvas where the floor art is, and stops player from moving any further down if they are.<br>
                 NewLevel();<br>
