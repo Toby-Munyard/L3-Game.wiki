@@ -64,13 +64,11 @@
         var coinYsource = 0;<br>
         var coinXpos = 0;<br>
         var coinYpos = 0;<br><br>
-
         //coin constants<br>
         const COIN_WIDTH = 200;<br>
         const COIN_HEIGHT = 300;<br>
         const COIN_ACTUAL_WIDTH = 60;<br>
         const COIN_ACTUAL_HEIGHT = 80;<br><br>
-
         //coin animation vars & constants<br>
         var coinSpriteArray = [];<br>
         const COIN_SPRITES = 6;<br>
