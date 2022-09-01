@@ -6,7 +6,7 @@
         var health = 3;<br>
         var score = 0;<br>
         var touchingPlatform = false;<br><br>
-                //art constants
+                //art constants<br>
         const BACKGROUND_1 = new Image();<br>
         BACKGROUND_1.src = 'images/Background.png';<br>
         const BACKGROUND_2 = new Image();<br>
