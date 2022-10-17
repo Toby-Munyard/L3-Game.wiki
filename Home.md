@@ -1,6 +1,6 @@
 Welcome to the L3-Game wiki!<br>
 **Game Idea**<br>
-My game will be a 2d platformer within a small arena. The objective will be to make it to the far right side of the arena as enemies fly down and try to hit the player. The enemies will be infinitely respawning until the player health drops below zero. Once the player passes 5 stages the game will put up a win screen. If the player dies before completing every stage a lose screen will be put up.<br><br>
+My game will be a 2d platformer within a small arena. The objective will be to make it to the far right side of the arena as enemies fly down and try to hit the player. The enemies will be infinitely respawning until the player health drops below zero. Once the player passes 5 stages the game will put up a win screen. If the player dies 3 times before completing every stage their health variable will drop below zero and a lose screen will be put up.<br><br>
 **Movement**<br>
 Movement will include left and right as well as up and down movement using arrow keys. Gravity will also pull the player down when they are not actively moving up.<br><br>
 **How do you win?** <br>
